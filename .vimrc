@@ -1,11 +1,17 @@
 " Syntax higlighting
-syntax on
+syntax off
 
-" Cursor
+" Parens matching
+set matchpairs=
+
+" Cursor look
 let &t_ti .= "\<Esc>[2 q" " On Vim startup (normal mode): block
 let &t_SI  = "\<Esc>[6 q" " Insert mode: vertical line
 let &t_EI  = "\<Esc>[2 q" " Back to normal mode: block
 let &t_te .= "\<Esc>[2 q" " Leave terminal with block after quitting Vim
+
+" Cursor change speed when switching normal/insert mode
+set timeoutlen=50
 
 " Indentation
 set tabstop=4    " tab is 4 columns
@@ -21,13 +27,11 @@ function! CodeMode()
         set textwidth=79
         set colorcolumn=80
         set number
-        set ruler
         set cursorline
     else
         set textwidth=0
         set colorcolumn=
         set nonumber
-        set noruler
         set nocursorline
     endif
 endfunction
