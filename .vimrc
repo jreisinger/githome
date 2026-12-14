@@ -1,5 +1,5 @@
 " Syntax higlighting
-syntax off
+syntax on
 
 " Parens matching
 set matchpairs=
