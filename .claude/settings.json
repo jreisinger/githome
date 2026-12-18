@@ -1,13 +1,28 @@
 {
   "enabledPlugins": {
     "modern-go-guidelines@goland-claude-marketplace": true,
-    "gopls-lsp@claude-plugins-official": true
+    "gopls-lsp@claude-plugins-official": true,
+    "go@go-skills": true,
+    "go-release@go-skills": true,
+    "andrej-karpathy-skills@karpathy-skills": true
   },
   "extraKnownMarketplaces": {
     "goland-claude-marketplace": {
       "source": {
         "source": "github",
         "repo": "JetBrains/go-modern-guidelines"
+      }
+    },
+    "go-skills": {
+      "source": {
+        "source": "github",
+        "repo": "spf13/go-skills"
+      }
+    },
+    "karpathy-skills": {
+      "source": {
+        "source": "github",
+        "repo": "forrestchang/andrej-karpathy-skills"
       }
     }
   },
