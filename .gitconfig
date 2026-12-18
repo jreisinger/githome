@@ -15,6 +15,12 @@
 [includeIf "gitdir:~/github.com/jozef-reisinger/"]
     path = ~/.gitconfig-tfs
 
+# I don't track this file in git, it is for stuff that I change ofter, like:
+# [delta]
+#    light = true # set to true if you're in a terminal w/ a light background color
+[include]
+    path = ~/.gitconfig.local
+
 [core]
     editor = vim
     filemode = false
@@ -33,8 +39,6 @@
 [delta]
     navigate = true # use n and N to move between diff sections
     file-style = normal # filename color
-[include]
-    path = ~/.gitconfig.local
 [merge]
     tool = vimdiff
 [push]
