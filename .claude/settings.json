@@ -26,5 +26,9 @@
       }
     }
   },
-  "theme": "auto"
+  "theme": "auto",
+  "permissions": {
+    "blockReadsOutsideWorkingDirectories": true,
+    "blockWritesOutsideWorkingDirectories": true
+  }
 }
