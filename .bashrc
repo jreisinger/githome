@@ -196,8 +196,7 @@ export MAIL="/var/mail/$USER"
 if [[ $- == *i* ]] && [[ "$(TZ=CET date +%k)" -lt 10 ]]; then
     #myquote
     #curl https://raw.githubusercontent.com/jreisinger/quotes/master/quotes.txt --silent | grep -v '^$' | shuf -n 1
-    go install github.com/jreisinger/quotes@latest
-    quotes -p -r
+    GOTOOLCHAIN=local go run github.com/jreisinger/quotes@latest -p -r
     #goal
 fi
 
